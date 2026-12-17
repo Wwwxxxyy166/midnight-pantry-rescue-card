@@ -1,0 +1,9 @@
+# Midnight Pantry Rescue Card
+
+A late-night chili-garlic noodle recipe card made from cupboard staples, with exact ratios, steps, and one pro tip.
+
+Run: `python3 main.py`
+
+[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/Wwwxxxyy166/midnight-pantry-rescue-card/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/Wwwxxxyy166/midnight-pantry-rescue-card/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
